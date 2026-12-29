@@ -13,3 +13,6 @@
 [submodule "py_learning"]
 	path = py_learning
 	url = https://github.com/Shahbazi-Amir/py_learning.git
+[submodule "personal_vpn"]
+	path = personal_vpn
+	url = https://github.com/Shahbazi-Amir/personal_vpn.git
